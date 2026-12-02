@@ -1,12 +1,10 @@
 ---
 Title: 最近のこと 2026年12月2日【日記】
 Category:
-  - 日記
+- 日記
+Date: 2026-12-02T23:00:02.475+09:00
+URL: https://www.neputa-note.net/entry/2026/12/02/recent-events
 EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/14729835035347640289
-PreviewURL: https://www.neputa-note.net/draft/entry/1qc2I4uNvQXFkCd0favqK2ncCus
-Draft: false
-Date: 2026-12-02T14:00:02.475Z
-CustomPath: 2026/12/02/recent-events
 ---
 
 <img src="https://cdn-ak.f.st-hatena.com/images/fotolife/n/neputa/20261202/20261202225603.webp" alt="アイキャッチ画像 夕暮れの湖畔のイラスト" width="800" height="420" loading="eager" fetchpriority="high">

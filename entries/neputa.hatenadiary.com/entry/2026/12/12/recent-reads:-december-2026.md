@@ -1,14 +1,12 @@
 ---
 Title: 最近の読書 2026年10月～12月――デイジー図書
 Category:
-  - 読書感想
-  - 高村薫
-  - Schirach
+- 読書感想
+- 高村薫
+- Schirach
+Date: 2026-12-12T01:53:24.875+09:00
+URL: https://www.neputa-note.net/entry/2026/12/12/recent-reads%3A-december-2026
 EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/14729835035349788179
-PreviewURL: https://www.neputa-note.net/draft/entry/v0P92IdJ-OA_uBrCkWAiBOc6TiY
-Draft: false
-CustomPath: 2026/12/12/recent-reads:-december-2026
-Date: 2026-12-11T16:53:24.875Z
 ---
 
 <img

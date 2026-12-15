@@ -1,12 +1,10 @@
 ---
 Title: このブログの技術記事が「レバテックフリーランス」で紹介されたお知らせ
 Category:
-  - IT技術
+- IT技術
+Date: 2026-12-15T16:52:03.146+09:00
+URL: https://www.neputa-note.net/entry/2026/12/15/this-blog-was-featured
 EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/14729835035354065616
-PreviewURL: https://www.neputa-note.net/draft/entry/TZHiUp0WF2gC7j5uu-7lxiNGMOw
-Draft: false
-CustomPath: 2026/12/15/this-blog-was-featured
-Date: 2026-12-15T07:52:03.146Z
 ---
 
 <img

@@ -1,9 +1,9 @@
 ---
 Title: 障害福祉サービス自立訓練（生活訓練）の記録 008―白杖歩行5回目
 Category:
-- 視覚障害
-- 自立訓練
-- 白杖歩行訓練
+  - 白杖歩行
+  - 自立訓練
+  - 視覚障害
 Date: 2026-12-04T16:49:08.577+09:00
 URL: https://www.neputa-note.net/entry/2026/12/04/independence-training-log-008
 EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/14729835035348466346

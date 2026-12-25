@@ -129,3 +129,7 @@ EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/1472
 バスの移動中に訓練士の方といろいろと話せたことも非常によかった。今後の訓練へのモチベーションも高まった。
 
 白杖の使い手として、またひとつ成長できた気がする。
+
+[blog:g:8454420450099486515:banner]
+
+[blog:g:4207112889944149375:banner]

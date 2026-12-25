@@ -123,3 +123,7 @@ EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/1472
 非常に大きな公園のため、園内は2～3回に分けて歩くことになるだろう。
 
 次回以降の訓練では、園内の道の状況や目印の確認、白杖歩行の実践を通じて、より安全に歩けるようになることを目指す。
+
+[blog:g:8454420450099486515:banner]
+
+[blog:g:4207112889944149375:banner]

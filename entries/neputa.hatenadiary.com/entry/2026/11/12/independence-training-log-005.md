@@ -114,3 +114,7 @@ EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/1472
 90分間はあっという間で、もっと聞きたかったこと学びたかったことがあったが、訓練はまだまだ続く。次回以降も、実生活で役立つスキルをさらに深く学んでいきたい。
 
 私の進化は止まらない。
+
+[blog:g:8454420450099486515:banner]
+
+[blog:g:4207112889944149375:banner]

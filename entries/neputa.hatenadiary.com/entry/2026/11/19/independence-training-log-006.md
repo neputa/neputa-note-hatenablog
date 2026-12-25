@@ -131,3 +131,7 @@ EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/1472
 
 * [鉄道駅用語集](https://www.hatosan.com/utc/railway_station_terms_list.html)
 * [駅構内図 | らくらくおでかけネット](https://www.ecomo-rakuraku.jp/ja/station_map/%E4%B8%AD%E9%87%8E%EF%BC%88%E6%9D%B1%E4%BA%AC%EF%BC%89/)
+
+[blog:g:8454420450099486515:banner]
+
+[blog:g:4207112889944149375:banner]

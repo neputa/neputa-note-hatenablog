@@ -128,3 +128,7 @@ EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/1472
 次回からは、都内最大級の広さをほこる昭和記念公園を舞台に、白杖歩行訓練を行う予定である。
 
 果たしてあの広大なエリアを単独で歩けるようになったりするのか？まったくイメージが湧かないが、とにかく楽しみだ。
+
+[blog:g:8454420450099486515:banner]
+
+[blog:g:4207112889944149375:banner]

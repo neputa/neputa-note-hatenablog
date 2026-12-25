@@ -1,13 +1,11 @@
 ---
 Title: 障害福祉サービス自立訓練（生活訓練）の記録 011―モニタリング
 Category:
-  - 自立訓練
-  - 視覚障害
+- 自立訓練
+- 視覚障害
+Date: 2026-12-26T02:06:35.452+09:00
+URL: https://www.neputa-note.net/entry/2026/12/26/independence-training-log-011
 EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/14729835035360562262
-PreviewURL: https://www.neputa-note.net/draft/entry/FG1ZyTvXIARYmGgfmihWT1
-Draft: false
-Date: 2026-12-25T17:06:35.452Z
-CustomPath: 2026/12/26/independence-training-log-011
 ---
 
 <img

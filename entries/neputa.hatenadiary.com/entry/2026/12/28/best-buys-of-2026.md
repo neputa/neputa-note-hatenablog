@@ -1,12 +1,10 @@
 ---
 Title: 【2026年ベストバイ】 視覚障害1年生の私が今年買ってよかったモノ
 Category:
-  - 日記
+- 日記
+Date: 2026-12-28T03:43:57.521+09:00
+URL: https://www.neputa-note.net/entry/2026/12/28/best-buys-of-2026
 EditURL: https://blog.hatena.ne.jp/neputa/neputa.hatenadiary.com/atom/entry/14729835035361497034
-PreviewURL: https://www.neputa-note.net/draft/entry/NaAJrTZrvkW8OOPiYf4hMM
-Draft: false
-Date: 2026-12-27T18:43:57.521Z
-CustomPath: 2026/12/28/best-buys-of-2026
 ---
 
 <img src="https://cdn-ak.f.st-hatena.com/images/fotolife/n/neputa/20261228/20261228034522.webp" alt="木製テーブルの上に並べられた白杖、遮光眼鏡、アクセシビリティマークを表示したスマートフォン、防水スニーカー、前後裏表のない下着。背景には観葉植物があり、スニーカーの上には金色の王冠マークが描かれている。" width="800" height="420" loading="eager" fetchpriority="high">
